@@ -1,0 +1,64 @@
+<style>
+  .travel-footer {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 50px 20px 20px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    border-top: 4px solid #0ea5e9;
+  }
+  .footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+  }
+  .f-box h2 { color: #0ea5e9; margin-bottom: 20px; font-size: 1.5rem; }
+  .f-box h2 span { color: #f8fafc; }
+  .f-box h3 { font-size: 1.1rem; margin-bottom: 20px; color: #fff; border-bottom: 2px solid #0ea5e9; display: inline-block; padding-bottom: 5px; }
+  .f-box p, .f-links a { color: #94a3b8; line-height: 1.6; font-size: 0.9rem; text-decoration: none; }
+  .f-links { list-style: none; padding: 0; }
+  .f-links li { margin-bottom: 10px; }
+  .f-links a:hover { color: #0ea5e9; padding-left: 5px; transition: 0.3s; }
+  .social-icons { display: flex; gap: 10px; margin-top: 15px; }
+  .s-btn { background: #1e293b; color: #fff; width: 35px; height: 35px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-weight: bold; }
+  .s-btn:hover { background: #0ea5e9; transform: translateY(-3px); transition: 0.3s; }
+  .footer-copyright {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #1e293b;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.8rem;
+  }
+  @media (max-width: 768px) { .travel-footer { text-align: center; } .social-icons { justify-content: center; } }
+</style>
+
+<footer class="travel-footer">
+  <div class="footer-grid">
+    <div class="f-box">
+      <h2>AIR 593<span></span></h2>
+      <p>Tu próxima aventura comienza aquí. Expertos en destinos nacionales e internacionales con las mejores tarifas del mercado.</p>
+    </div>
+
+    
+
+    <div class="f-box">
+      <h3>Contacto</h3>
+      <p>📍 itsqmet</p>
+      <p></p>
+      <p>📞 +593 995953133</p>
+    </div>
+
+    <div class="f-box">
+      <h3>Síguenos</h3>
+      <div class="social-icons">
+        <a href="#" class="s-btn">FB</a>
+        <a href="#" class="s-btn">IG</a>
+        <a href="#" class="s-btn">TW</a>
+      </div>
+    </div>
+  </div>
+
+ 
+</footer>

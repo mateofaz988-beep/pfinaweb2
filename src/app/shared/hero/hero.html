@@ -1,0 +1,12 @@
+<div class="w-full bg-center bg-cover h-[35rem]" [style.backgroundImage]="'url(' + imagenUrl + ')'">
+    <div class="flex items-center justify-center w-full h-full bg-gray-900/40">
+        <div class="text-center px-4">
+            <h1 class="text-3xl font-semibold text-white lg:text-5xl">
+                {{ titulo }} <span class="text-blue-400">{{ resaltado }}</span> BIENVENIDOS
+            </h1>
+            <button routerLink="/catalogo" class="px-8 py-3 mt-6 text-sm font-medium text-white capitalize bg-blue-600 rounded-md hover:bg-blue-500 focus:outline-none">
+                Empezar Aventura
+            </button>
+        </div>
+    </div>
+</div>
